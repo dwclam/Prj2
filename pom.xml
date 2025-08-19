@@ -1,0 +1,50 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.orange</groupId>
+  <artifactId>spring-boot-non-jwt</artifactId>
+  <version>1.0</version>
+  
+  <parent>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-parent</artifactId>
+    <version>2.6.7</version>
+</parent>
+
+<properties>
+    <java.version>1.8</java.version>
+</properties>
+
+<!-- <dependencies>
+    <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-web-services</artifactId>
+    </dependency>
+  <dependency>
+    <groupId>mysql</groupId>
+    <artifactId>mysql-connector-java</artifactId>
+    <version>8.0.33</version> 
+    <!<scope>runtime</scope> 
+</dependency>ersion>8.0.33</version> 
+</dependency>
+
+</dependencies> -->
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web-services</artifactId>
+            <!-- Nếu bạn đang dùng Spring Boot, bạn không cần khai báo version ở đây,
+                 nó sẽ được quản lý bởi Spring Boot parent/bom -->
+        </dependency>
+
+        <dependency>
+            <groupId>mysql</groupId>
+            <artifactId>mysql-connector-java</artifactId>
+            <version>8.0.33</version> <!-- Đảm bảo phiên bản này phù hợp -->
+            <scope>runtime</scope>
+        </dependency>
+
+        <!-- Các dependencies khác của bạn -->
+
+    </dependencies>
+
+</project>
