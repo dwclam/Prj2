@@ -15,7 +15,8 @@
 "editor.suggestOnTriggerCharacters": false,
 "editor.wordBasedSuggestions": "off",
 "editor.inlineSuggest.enabled": false,
-"editor.minimap.enabled": false
+"editor.minimap.enabled": false,
+"java.configuration.updateBuildConfiguration": "interactive"
 
 
 }
