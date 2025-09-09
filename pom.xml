@@ -42,6 +42,12 @@
             <version>8.0.33</version> <!-- Đảm bảo phiên bản này phù hợp -->
             <scope>runtime</scope>
         </dependency>
+        <dependency>
+            <groupId>org.modelmapper</groupId>
+            <artifactId>modelmapper</artifactId>
+            <version>3.2.0</version>
+        </dependency>
+
 
         <!-- Các dependencies khác của bạn -->
 

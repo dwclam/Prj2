@@ -1,3 +1,21 @@
 {
-    "java.compile.nullAnalysis.mode": "automatic"
+    "java.compile.nullAnalysis.mode": "automatic",
+    "files.exclude": {
+        "**/*.class": true,
+        "**/out": true,
+        "**/target": true
+    },
+    "workbench.tree.indent": 20,
+    "editor.quickSuggestions": {
+        "comments": "off",
+        "strings": "off",
+        "other": "off"
+    },
+"editor.parameterHints.enabled": false,
+"editor.suggestOnTriggerCharacters": false,
+"editor.wordBasedSuggestions": "off",
+"editor.inlineSuggest.enabled": false,
+"editor.minimap.enabled": false
+
+
 }
